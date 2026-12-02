@@ -1,0 +1,135 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath}
+\usepackage[margin=1in,headheight=14pt,footskip=24pt]{geometry}
+\usepackage{url}
+\usepackage{float}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\small Review draft, 1 December 2026}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\small Review draft, 1 December 2026}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\emergencystretch=3em
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title[A size-7 instance with no weakly stable matching]{A size-7 instance with no weakly stable matching for three-sided matching with cyclic preferences}
+\author{Pavlos Moros}
+\date{}
+\makeatletter
+\g@addto@macro\@setauthors{\par\vskip 5pt{\centering\footnotesize Independent researcher, San Francisco, CA, USA\par}}
+\makeatother
+
+\begin{document}
+\begin{abstract}
+We give an explicit instance of the three-sided stable matching problem with cyclic preferences, with seven agents
+of each kind and complete strict preference lists, that has no weakly stable matching. The smallest published
+instance without one has size 20 (Lerner, 2023), and a recent preprint gives size 13 (Atashbar, 2026). Since every
+instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the least size of an
+instance without one is 6 or 7. The claim is a finite statement about $7!^2 = 25{,}401{,}600$ matchings. It is checked
+by exhaustive search and by a propositional refutation with a machine-checked proof; the programs and the proof file
+accompany this note.
+\end{abstract}
+\maketitle
+
+\section{The problem and the result}
+There are $n$ men, $n$ women and $n$ dogs. Each man has a strict ranking of all women, each woman a strict ranking of
+all dogs, and each dog a strict ranking of all men. A \emph{matching} is a partition of the $3n$ agents into $n$
+triples, each with one man, one woman and one dog. A triple $(m,w,d)$ \emph{blocks} a matching if $m$ strictly prefers
+$w$ to the woman he is matched with, $w$ strictly prefers $d$ to her dog, and $d$ strictly prefers $m$ to its man.
+A matching is \emph{weakly stable} if no triple blocks it. This is Problem 11 of Knuth's
+\emph{Mariages stables}~\cite{Knuth}, in the form studied in \cite{BGJK,ESS,PP,LP,Lerner}.
+
+Every instance with $n\le 3$ has a weakly stable matching \cite{BGJK}, as does every instance with $n=4$ \cite{ESS}
+and with $n=5$ \cite{PP}. Lam and Plaxton \cite{LP} gave the first instance without one, of size $n=90$. Lerner
+\cite{Lerner} reduced the size to $20$, and a recent preprint of Atashbar \cite{Atashbar} gives an instance of size
+$13$ and states that sizes 6 to 12 remain open. Let $n_{\min}$ be the least $n$ for which some instance has no
+weakly stable matching; so $6\le n_{\min}\le 20$ in the published literature, and $n_{\min}\le 13$ by \cite{Atashbar}.
+
+\begin{theorem}\label{thm:main}
+The instance $I_7$ of Table~\ref{tab:inst}, with $n=7$, has no weakly stable matching.
+\end{theorem}
+\begin{corollary}
+$6\le n_{\min}\le 7$.
+\end{corollary}
+Whether an instance of size 6 without a weakly stable matching exists is open.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}ll@{\hspace{2.2em}}ll@{\hspace{2.2em}}ll@{}}
+\multicolumn{2}{@{}l}{men rank women} & \multicolumn{2}{l}{women rank dogs} & \multicolumn{2}{l}{dogs rank men}\\[2pt]
+$m_0$ & \texttt{0 2 3 4 5 6 1} & $w_0$ & \texttt{0 1 3 4 5 6 2} & $d_0$ & \texttt{1 3 4 2 5 6 0} \\
+$m_1$ & \texttt{1 0 2 4 5 6 3} & $w_1$ & \texttt{1 2 0 5 6 3 4} & $d_1$ & \texttt{0 1 3 4 5 2 6} \\
+$m_2$ & \texttt{1 0 4 5 2 3 6} & $w_2$ & \texttt{2 3 4 0 1 6 5} & $d_2$ & \texttt{0 2 3 4 1 5 6} \\
+$m_3$ & \texttt{2 3 4 5 1 0 6} & $w_3$ & \texttt{0 2 3 4 1 6 5} & $d_3$ & \texttt{1 2 3 4 6 5 0} \\
+$m_4$ & \texttt{2 3 4 5 6 1 0} & $w_4$ & \texttt{1 3 4 5 6 0 2} & $d_4$ & \texttt{2 1 3 4 5 6 0} \\
+$m_5$ & \texttt{4 2 5 3 6 1 0} & $w_5$ & \texttt{1 3 4 5 6 0 2} & $d_5$ & \texttt{0 3 4 5 2 6 1} \\
+$m_6$ & \texttt{2 4 1 5 3 6 0} & $w_6$ & \texttt{1 2 3 4 5 6 0} & $d_6$ & \texttt{1 3 4 5 0 2 6}
+\end{tabular}
+\caption{The instance $I_7$. Each list is in decreasing order of preference; for example $m_0$ likes $w_0$ best and $w_1$ least. The same data is in the file \texttt{instance\_n7.txt}.}
+\label{tab:inst}
+\end{table}
+
+\section{Verification}
+Theorem~\ref{thm:main} says that each of the $7!^2=25{,}401{,}600$ matchings of $I_7$ is blocked by some triple. We
+have no proof that a person can check by hand. The statement was verified in the following ways, by programs written
+separately from one another.
+
+\emph{Exhaustive search.} The program \texttt{verify.py} (Python standard library only) reads the instance and
+searches all matchings directly from the definition. It matches the men one at a time and abandons a partial matching
+as soon as a triple of already matched agents blocks it; such a triple blocks every extension, so no matching is
+missed. It finds no weakly stable matching, in a few seconds. With the option \texttt{-{}-plain} it tests all
+$25{,}401{,}600$ matchings one by one with no pruning (under a minute), with the same result. Two further exhaustive enumerations, written in C by separate
+automated sessions, gave the same count of zero.
+
+\emph{Propositional certificate.} The file \texttt{certificate/instance.cnf} is a formula in 147 variables and 1715
+clauses that is satisfied by every weakly stable matching of $I_7$: the variables say which pairs (man, woman),
+(woman, dog) and (dog, man) are matched, and for each of the 343 triples one clause says that the triple does not
+block. The file \texttt{certificate/instance.drat} is a DRUP refutation of this formula produced by a SAT solver. It
+is accepted by \texttt{drat-trim} \cite{drat}. The program \texttt{certificate/check\_certificate.py} (standard
+library only) rebuilds the formula from the instance, compares it with the file clause by clause, and replays the
+refutation by reverse unit propagation.
+
+\emph{Positive control.} Swapping the first two entries of the list of $m_0$ gives an instance
+(\texttt{control\_n7.txt}) that the same programs report to have 409 weakly stable matchings; one of them is stored
+and is checked from the definition.
+
+\section{How the instance was found, and what is not claimed}
+The search started from a small configuration with incomplete lists and no stable matching (three men, three women
+and three dogs) of the kind Lerner uses as the building block of his constructions \cite{Lerner}, placed at the top
+of the lists of those nine agents. The remaining entries were
+filled in by a counterexample-guided SAT search: propose a completion, find a weakly stable matching of it if there is
+one, add a constraint that excludes the reason, and repeat. Instances of sizes 12 down to 8 were found on the way.
+
+We do not claim that 7 is the least size, that $I_7$ is unique or canonical in any sense, or that this route is the
+only one. The result has not been peer reviewed. Comments and corrections are very welcome.
+
+\section*{Credit and AI assistance}
+The problem is Knuth's \cite{Knuth}. The lower bound $n_{\min}\ge 6$ is due to \cite{BGJK,ESS,PP}, the first
+counterexample to \cite{LP}, and the building block and the previous published record to Lerner \cite{Lerner}; the
+size-13 instance is Atashbar's \cite{Atashbar}.
+
+The instance, the programs and the text of this note were produced with Claude (Anthropic), running in an automated
+workflow set up and directed by the author, and were re-checked there by separate review passes and separately
+written programs. The claim and its presentation remain the author's responsibility.
+
+\begin{thebibliography}{9}
+\bibitem{Atashbar} T.~Atashbar, An instance of size 13 with no weakly stable matching for three-sided matching with
+cyclic preferences, preprint, Hexagon 2612.00098v1 (2026), \url{https://hexagonmath.org/2612.00098v1}.
+\bibitem{BGJK} E.~Boros, V.~Gurvich, S.~Jaslar, D.~Krasner, Stable matchings in three-sided systems with cyclic
+preferences, Discrete Mathematics 289 (2004).
+\bibitem{ESS} K.~Eriksson, J.~Sj\"ostrand, P.~Strimling, Three-dimensional stable matching with cyclic preferences,
+Mathematical Social Sciences 52 (2006).
+\bibitem{drat} N.~Wetzler, M.~J.~H.~Heule, W.~A.~Hunt Jr., DRAT-trim: efficient checking and trimming using expressive
+clausal proofs, SAT 2014; \url{https://github.com/marijnheule/drat-trim}.
+\bibitem{Knuth} D.~E.~Knuth, Mariages stables et leurs relations avec d'autres probl\`emes combinatoires, Les Presses
+de l'Universit\'e de Montr\'eal, 1976.
+\bibitem{LP} C.-K.~Lam, C.~G.~Plaxton, On the existence of three-dimensional stable matchings with cyclic
+preferences, arXiv:1905.02844 (2019).
+\bibitem{Lerner} E.~Yu.~Lerner, Instances of small size with no weakly stable matching for three-sided problem with
+complete cyclic preferences, Discrete Applied Mathematics (2023), doi:10.1016/j.dam.2023.02.020; arXiv:2107.10102.
+\bibitem{PP} K.~Pashkovich, L.~Poirrier, Three-dimensional stable matching with cyclic preferences, Optimization
+Letters 14 (2020); arXiv:1807.05638.
+\end{thebibliography}
+\end{document}

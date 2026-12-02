@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A size-7 instance with no weakly stable matching for three-sided matching with cyclic preferences"
+type: article
+authors:
+  - family-names: Moros
+    given-names: Pavlos
+    affiliation: "Independent researcher, San Francisco, CA, USA"
+    orcid: "https://orcid.org/0009-0004-8130-5304"
+version: "2026-12 review draft (v1.0)"
+license: CC-BY-4.0
+keywords:
+  - stable matching
+  - three-sided matching
+  - cyclic preferences
+  - 3DSM-CYC
+  - SAT
+  - computer-assisted proof
+abstract: >-
+  An explicit instance of the three-sided stable matching problem with cyclic preferences (Knuth, 1976), with seven
+  men, seven women and seven dogs and complete strict preference lists, that has no weakly stable matching. The
+  smallest published instance without one has size 20 (Lerner, 2023), and a recent preprint gives size 13 (Atashbar,
+  2026). Since every instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the
+  least size of an instance without one is 6 or 7. The claim is checked by exhaustive search over all 25,401,600
+  matchings and by a propositional refutation with a machine-checked proof; programs and the proof file are included.
