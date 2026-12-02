@@ -23,3 +23,7 @@ abstract: >-
   2026). Since every instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the
   least size of an instance without one is 6 or 7. The claim is checked by exhaustive search over all 25,401,600
   matchings and by a propositional refutation with a machine-checked proof; programs and the proof file are included.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24736251
+    description: "Zenodo concept DOI (all versions)"

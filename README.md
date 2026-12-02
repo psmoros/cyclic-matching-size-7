@@ -2,6 +2,8 @@
 
 Review draft, 1 December 2026. Not peer reviewed.
 
+Archived at Zenodo: https://doi.org/10.5281/zenodo.24736251 (all versions; v1.0 is 10.5281/zenodo.24736252).
+
 **Claim.** The instance in `instance_n7.txt` (7 men, 7 women, 7 dogs; men rank women, women rank dogs, dogs rank
 men; complete strict lists) has no weakly stable matching: each of its 7!^2 = 25,401,600 matchings is blocked by a
 triple (m, w, d) in which m strictly prefers w to his woman, w strictly prefers d to her dog, and d strictly prefers
