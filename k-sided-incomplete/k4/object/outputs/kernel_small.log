@@ -1,0 +1,22 @@
+== k=3 n=2
+k=3 n=2 matchings=13 vars=62 clauses=145 gen_s=0.0
+result=UNSAT solve_s=0.0
+        0.04 real         0.02 user         0.00 sys
+            22380544  maximum resident set size
+== k=3 n=3
+k=3 n=3 matchings=172 vars=837 clauses=2575 gen_s=0.0
+result=SAT solve_s=0.0
+entries 18
+{"0,0": [0], "0,1": [2, 0], "0,2": [2, 1], "1,0": [1, 2, 0], "1,1": [2, 0], "1,2": [0, 1], "2,0": [0, 1], "2,1": [2], "2,2": [1, 2, 0]}
+        0.03 real         0.02 user         0.00 sys
+            22102016  maximum resident set size
+== k=4 n=2
+k=4 n=2 matchings=25 vars=168 clauses=585 gen_s=0.0
+result=UNSAT solve_s=0.0
+        0.03 real         0.02 user         0.00 sys
+            21430272  maximum resident set size
+== k=4 n=3
+k=4 n=3 matchings=946 vars=6705 clauses=27478 gen_s=0.0
+time: command terminated abnormally
+      300.01 real       298.80 user         0.65 sys
+           331284480  maximum resident set size

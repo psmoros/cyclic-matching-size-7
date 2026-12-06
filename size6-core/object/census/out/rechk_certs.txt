@@ -1,0 +1,30 @@
+k=0 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=1 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=2 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=3 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=4 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=5 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=6 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=7 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=8 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=9 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=10 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=11 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 f372d01a49fb7b5b, 5989612 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=12 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 707881311eac56d4, 12618024 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=13 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 e77e3c3e453e5881, 18117449 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=14 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 5599334309ce8dcd, 27796128 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=15 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 26960e1d344aeb4c, 43070767 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=16 models 3 classes 3 blocked 1944 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 74b250f1272cfdce, 66523711 bytes); blocking_clauses 1944 distinct 1944 non_class_images 0
+k=17 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 0ba6957c64a56e61, 84231795 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=18 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 ae32a6d9bd7eb405, 112354786 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=19 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 1503ee521a95feb1, 123229365 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=20 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 088c09ee0872367c, 120894782 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=21 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 7359f68bd70746b2, 94282161 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=22 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 5ab5643ede84ab1b, 54379727 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=23 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 e94557f07f560041, 25065147 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=24 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True proof not kept (sha256 5a49222f9604ce59, 9845322 bytes); blocking_clauses 0 distinct 0 non_class_images 0
+k=25 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=26 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+k=27 models 0 classes 0 blocked 0 final UNSAT recorded_drat 's VERIFIED' cnf_sha_ok True drat-trim rerun: s VERIFIED; blocking_clauses 0 distinct 0 non_class_images 0
+classes found (k, canon): [(16, '000118e04bb41389'), (16, '000118e04bd81389'), (16, '000118e04be41389')]
+census statement holds per records: True

@@ -1,0 +1,9 @@
+c reading proof from stdin
+c parsing input formula with 261846 variables and 1574682 clauses
+c finished parsing, read 38744064 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 107701 of 1574682 clauses in core                            
+c 30418 of 327889 lemmas in core using 5365300 resolution steps
+c 0 RAT lemmas in core; 40936 redundant literals in core lemmas
+s VERIFIED
+c verification time: 21.166 seconds

@@ -1,0 +1,1 @@
+TEST_CERT skel=skel/kernel_only_n7.skel completions=20 matchings_checked=1000 blocked=1000 mismatches=0

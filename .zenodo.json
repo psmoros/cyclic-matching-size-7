@@ -2,7 +2,7 @@
   "title": "A size-7 instance with no weakly stable matching for three-sided matching with cyclic preferences",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "An explicit instance of the three-sided stable matching problem with cyclic preferences (Knuth, 1976), with seven men, seven women and seven dogs and complete strict preference lists, that has no weakly stable matching. The smallest published instance without one has size 20 (Lerner, 2023), and a recent preprint gives size 13 (Atashbar, 2026). Since every instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the least size of an instance without one is 6 or 7. The claim is checked by exhaustive search over all 25,401,600 matchings and by a propositional refutation with a machine-checked proof; programs and the proof file are included. Review draft, not peer reviewed. Produced with AI assistance (Claude, Anthropic); see the note.",
+  "description": "An explicit instance of the three-sided stable matching problem with cyclic preferences (Knuth, 1976), with seven men, seven women and seven dogs and complete strict preference lists, that has no weakly stable matching. The smallest published instance without one has size 20 (Lerner, 2023), and a recent preprint gives size 13 (Atashbar, 2026). Since every instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the least size of an instance without one is 6 or 7. The claim is checked by exhaustive search over all 25,401,600 matchings and by a propositional refutation with a machine-checked proof; programs and the proof file are included. Version 1.1 (6 December 2026) adds: every instance of size 6 that contains a core of size 3 has a weakly stable matching (computer-assisted); a record of two further instances of size 7 posted by T. Atashbar on 3 December 2026, which are checked here and shown not to be this instance renamed; and, for cyclic matching with 4, 5 or 6 kinds of agents and incomplete lists (a question of Lerner and Lerner), that the least number of agents of each kind with no weakly stable matching is exactly 4. The size-7 instance, its programs and its certificate are unchanged from version 1.0. Review draft, not peer reviewed. Produced with AI assistance (Claude, Anthropic); see the note.",
   "creators": [
     {
       "name": "Moros, Pavlos",
@@ -11,7 +11,7 @@
     }
   ],
   "license": "cc-by-4.0",
-  "version": "v1.0",
+  "version": "v1.1",
   "keywords": [
     "stable matching",
     "three-sided matching",
@@ -30,6 +30,16 @@
       "identifier": "arXiv:1807.05638",
       "relation": "references",
       "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2101.08223",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.24798973",
+      "relation": "references",
+      "scheme": "doi"
     }
   ]
 }

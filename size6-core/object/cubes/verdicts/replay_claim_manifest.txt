@@ -1,0 +1,5 @@
+# output of: python3 -I code/replay.py cubes/manifest_claim.tsv (run from claim/ by the claim builder k6-claim, 2026-12-02T02:43Z; out/k6claim_checks/repro_test.txt of runs/2026-12-02-0219)
+REPLAY cubes/CORE6_H.skel cube=CORE6_H_S1 matchings=2540 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY cubes/CORE6_K3_00.skel cube=CORE6_K3_00_S1 matchings=2148 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY cubes/CORE6_K3_02.skel cube=CORE6_K3_02_S1 matchings=2508 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY_SUMMARY ok=3 bad=0

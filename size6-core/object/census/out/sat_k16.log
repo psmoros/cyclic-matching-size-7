@@ -1,0 +1,4 @@
+k=16 models=3 classes=3 blocked=1944 final=UNSAT drat=s VERIFIED proof_bytes=66523711 sec=29.5
+  class canon 000118e04bd81389 orbit 648 rep [[0, 1], [1, 2], [0], [1, 0, 2], [2, 1], [0], [1, 2], [1, 0], [0]]
+  class canon 000118e04be41389 orbit 648 rep [[0, 1], [1, 2], [0], [0, 1, 2], [2, 1], [0], [1, 2], [1, 0], [0]]
+  class canon 000118e04bb41389 orbit 648 rep [[0, 1], [1, 2], [0], [0, 2, 1], [2, 1], [0], [1, 2], [1, 0], [0]]

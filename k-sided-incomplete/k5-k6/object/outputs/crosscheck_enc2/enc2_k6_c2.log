@@ -1,0 +1,32 @@
+it=100 cuts=772 vars=95453 clauses=573395 s=1.8
+it=200 cuts=1483 vars=153287 clauses=921110 s=3.8
+it=300 cuts=2114 vars=188945 clauses=1135689 s=8.0
+it=400 cuts=2603 vars=210972 clauses=1268340 s=13.3
+it=500 cuts=2962 vars=224169 clauses=1347881 s=19.2
+it=600 cuts=3208 vars=231393 clauses=1391471 s=27.8
+it=700 cuts=3449 vars=238238 clauses=1432782 s=39.7
+it=800 cuts=3657 vars=243488 clauses=1464490 s=54.0
+it=900 cuts=3850 vars=248285 clauses=1493465 s=73.8
+it=1000 cuts=4016 vars=252173 clauses=1516959 s=99.6
+it=1100 cuts=4198 vars=256884 clauses=1545407 s=157.3
+it=1200 cuts=4358 vars=260674 clauses=1568307 s=366.0
+ENC2_DUMP TMPDIR/kn3c/enc2_k6n3_c2.cnf.gz sha256(uncompressed)=025c4bff393279aa4949a52f83400f6b0604875b167e83ec37479188e8af7c81
+ENC2_OUTER_UNSAT k=6 case=c2 it=1208 cuts=4368 vars=260934 clauses=1569877 s=477.3
+      477.31 real       474.63 user         2.31 sys
+           976519168  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              178624  page reclaims
+                  43  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  88  voluntary context switches
+               24285  involuntary context switches
+       3766449544290  instructions retired
+       1826183558638  cycles elapsed
+           254182696  peak memory footprint

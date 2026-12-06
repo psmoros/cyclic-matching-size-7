@@ -1,0 +1,27 @@
+N=2 letters=25 kept_minimal=25 partial_inj=7 prep_s=0.0
+k=1 reduced_sets=13 max_set_size=7 bad_sets=0 t=0.0
+k=2 reduced_sets=30 max_set_size=8 bad_sets=0 t=0.0
+k=3 reduced_sets=33 max_set_size=9 bad_sets=0 t=0.0
+k=4 reduced_sets=35 max_set_size=9 bad_sets=0 t=0.0
+k=5 reduced_sets=35 max_set_size=9 bad_sets=0 t=0.0
+k=6 reduced_sets=36 max_set_size=9 bad_sets=0 t=0.1
+k=7 reduced_sets=35 max_set_size=9 bad_sets=0 t=0.1
+PERIODIC: R_7 == R_5; sequence repeats with period 2 from k=5
+        0.12 real         0.08 user         0.00 sys
+            13828096  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1797  page reclaims
+                  44  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                  62  involuntary context switches
+          1334528955  instructions retired
+           307456846  cycles elapsed
+             8962432  peak memory footprint

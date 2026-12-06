@@ -1,0 +1,11 @@
+header (261846, 1574676) clauses_read 1574676 maxvar 261846
+aux_defined 261738 S 108 B 261630 bad_defs 0 []
+units 36 expected 36 units_equal True extra_units [] missing []
+trans distinct 36 of 36 copies 108
+lbu distinct 108 of 108 copies 108
+E1-c clauses 1
+unexplained (pass1) 0 []
+cuts 4427 long_count_pass1 4427 cuts_ok 4427 distinct_mu 4427 cut_problems 0 []
+mu size histogram [(0, 1), (1, 724), (2, 3471), (3, 231)]
+clauses explained 1574676 of 1574676
+AUDIT OK k6n3_c2.cnf.gz 6 c2

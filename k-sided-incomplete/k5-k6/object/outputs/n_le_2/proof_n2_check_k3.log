@@ -1,0 +1,1 @@
+K=3 instances=15625 prescribed_matching_blocked=0 cases={'F3-perfect': 148, 'F4-empty': 4, 'F5-single': 96, 'F6-flexible': 8, 'S1': 7560, 'S1-empty': 3969, 'S2-top': 3840}

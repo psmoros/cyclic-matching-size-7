@@ -1,0 +1,26 @@
+burnside: |G| 648 reduced_labelled 1614530 sum_fix 2085912 orbits 3219 remainder 0
+k=0 reduced_labelled 1 orbits 1
+k=3 reduced_labelled 27 orbits 1
+k=5 reduced_labelled 81 orbits 1
+k=6 reduced_labelled 270 orbits 2
+k=7 reduced_labelled 351 orbits 2
+k=8 reduced_labelled 1377 orbits 5
+k=9 reduced_labelled 2574 orbits 10
+k=10 reduced_labelled 6237 orbits 16
+k=11 reduced_labelled 12204 orbits 32
+k=12 reduced_labelled 25137 orbits 54
+k=13 reduced_labelled 45117 orbits 96
+k=14 reduced_labelled 79191 orbits 154
+k=15 reduced_labelled 125802 orbits 246
+k=16 reduced_labelled 182196 orbits 338
+k=17 reduced_labelled 238464 orbits 444
+k=18 reduced_labelled 271188 orbits 500
+k=19 reduced_labelled 255528 orbits 486
+k=20 reduced_labelled 192807 orbits 378
+k=21 reduced_labelled 111780 orbits 253
+k=22 reduced_labelled 47196 orbits 123
+k=23 reduced_labelled 13878 orbits 52
+k=24 reduced_labelled 2745 orbits 18
+k=25 reduced_labelled 351 orbits 5
+k=26 reduced_labelled 27 orbits 1
+k=27 reduced_labelled 1 orbits 1

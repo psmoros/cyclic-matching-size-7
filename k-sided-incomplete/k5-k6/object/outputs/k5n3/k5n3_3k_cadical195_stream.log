@@ -1,0 +1,3 @@
+drat-trim pid 61867 cube fifo TMPDIR/kn3c/cubefifo_61865_none.cnf
+vars 59229 clauses 301078 solver cadical195 cube none: UNSAT (solve 1.1 s)
+CUBE_VERDICT cube=none solver=cadical195 result=UNSAT drat=VERIFIED solve_s=1.1 total_s=2.7

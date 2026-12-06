@@ -1,0 +1,22 @@
+[
+ {
+  "k": 17,
+  "matchings": 172,
+  "vars": 2608,
+  "base_clauses": 6189,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "43afb3a05e60130c988f724049e69457c5df930fd5549749e1e42d0a117d315a",
+  "proof_sha256": "0ba6957c64a56e61e6fd2efed8b6800dc13ab89d2568055e32fad69e4f7fb1b4",
+  "proof_bytes": 84231795,
+  "files_kept": [
+   "k17.cnf.gz"
+  ],
+  "enum_seconds": 7.8,
+  "total_seconds": 48.06,
+  "class_list": []
+ }
+]

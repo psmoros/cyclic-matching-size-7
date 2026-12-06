@@ -1,0 +1,11 @@
+header (59229, 301078) clauses_read 301078 maxvar 59229
+aux_defined 59139 S 90 B 59049 bad_defs 0 []
+units 45 expected 45 units_equal True extra_units [] missing []
+trans distinct 30 of 30 copies 90
+lbu distinct 90 of 90 copies 90
+E1-c clauses 0
+unexplained (pass1) 0 []
+cuts 5428 long_count_pass1 5428 cuts_ok 5428 distinct_mu 5428 cut_problems 0 []
+mu size histogram [(0, 1), (1, 243), (2, 3888), (3, 1296)]
+clauses explained 301078 of 301078
+AUDIT OK k5n3_3k.cnf.gz 5 3k

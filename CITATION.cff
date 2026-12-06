@@ -7,7 +7,7 @@ authors:
     given-names: Pavlos
     affiliation: "Independent researcher, San Francisco, CA, USA"
     orcid: "https://orcid.org/0009-0004-8130-5304"
-version: "2026-12 review draft (v1.0)"
+version: "2026-12 review draft (v1.1)"
 license: CC-BY-4.0
 keywords:
   - stable matching
@@ -23,6 +23,10 @@ abstract: >-
   2026). Since every instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the
   least size of an instance without one is 6 or 7. The claim is checked by exhaustive search over all 25,401,600
   matchings and by a propositional refutation with a machine-checked proof; programs and the proof file are included.
+  Version 1.1 adds: every instance of size 6 that contains a core of size 3 has a weakly stable matching
+  (computer-assisted); a record of two further instances of size 7 posted by Atashbar on 3 December 2026; and, for
+  cyclic matching with 4, 5 or 6 kinds of agents and incomplete lists, that the least number of agents of each kind
+  with no weakly stable matching is exactly 4.
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24736251

@@ -1,0 +1,4 @@
+TEST_CORE_COVER skel/kernel_only_n6.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000
+TEST_CORE_COVER skel/k6_K3_00.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000
+TEST_CORE_COVER skel/k6_K3_02.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000
+TEST_CORE_COVER skel/kernel_only_n7.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000

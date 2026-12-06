@@ -1,0 +1,35 @@
+# census3x: reduced labelled edge sets 1614530, edge-set orbits 3219, sum of orbit sizes 1614530 (equal, OK)
+# k red_labelled orbits orbit_size_sum orderings_on_reps unsolvable_orderings_on_reps classes
+k=0 1 1 1 1 0 0
+k=1 0 0 0 0 0 0
+k=2 0 0 0 0 0 0
+k=3 27 1 27 1 0 0
+k=4 0 0 0 0 0 0
+k=5 81 1 81 2 0 0
+k=6 270 2 270 3 0 0
+k=7 351 2 351 10 0 0
+k=8 1377 5 1377 24 0 0
+k=9 2574 10 2574 73 0 0
+k=10 6237 16 6237 188 0 0
+k=11 12204 32 12204 652 0 0
+k=12 25137 54 25137 1652 0 0
+k=13 45117 96 45117 5116 0 0
+k=14 79191 154 79191 14632 0 0
+k=15 125802 246 125802 43640 0 0
+k=16 182196 338 182196 114432 3 3
+k=17 238464 444 238464 308672 0 0
+k=18 271188 500 271188 750560 0 0
+k=19 255528 486 255528 1706304 0 0
+k=20 192807 378 192807 3209472 0 0
+k=21 111780 253 111780 5546880 0 0
+k=22 47196 123 47196 7091712 0 0
+k=23 13878 52 13878 8304768 0 0
+k=24 2745 18 2745 7651584 0 0
+k=25 351 5 351 6158592 0 0
+k=26 27 1 27 3359232 0 0
+k=27 1 1 1 10077696 0 0
+# total orderings examined 54345898, unsolvable orderings 3, classes 3
+class 0 canon 000118e04be41389 entries 16 aut 1 labelled_copies 648 lists [0,1] [1,2] [0] [0,1,2] [2,1] [0] [1,2] [1,0] [0]
+class 1 canon 000118e04bb41389 entries 16 aut 1 labelled_copies 648 lists [0,1] [1,2] [0] [0,2,1] [2,1] [0] [1,2] [1,0] [0]
+class 2 canon 000118e04bd81389 entries 16 aut 1 labelled_copies 648 lists [0,1] [1,2] [0] [1,0,2] [2,1] [0] [1,2] [1,0] [0]
+# labelled unsolvable reduced instances (orbit-stabilizer) 1944

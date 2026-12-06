@@ -1,0 +1,8 @@
+REPLAY skel/CORE6_H.skel cube=CORE6_H_S0 matchings=3004 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/CORE6_H.skel cube=CORE6_H_S1 matchings=2540 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/CORE6_K3_00.skel cube=CORE6_K3_00_S0 matchings=2644 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/CORE6_K3_00.skel cube=CORE6_K3_00_S1 matchings=2148 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/CORE6_K3_02.skel cube=CORE6_K3_02_S0 matchings=2564 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/CORE6_K3_02.skel cube=CORE6_K3_02_S1 matchings=2508 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY skel/kernel_only_n6.skel cube=K6_all matchings=1180 cnf_sha_match=True drat_trim=s VERIFIED
+REPLAY_SUMMARY ok=7 bad=0

@@ -1,0 +1,2 @@
+it=100 cuts=425 vars=5352 clauses=22202 s=0.1
+ENC2_OUTER_UNSAT k=4 case=c2 it=199 cuts=561 vars=5895 clauses=24510 s=2.4

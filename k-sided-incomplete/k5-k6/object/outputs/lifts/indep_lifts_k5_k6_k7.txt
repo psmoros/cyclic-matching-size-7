@@ -1,0 +1,6 @@
+7405956f80971cf38c49f8e2210f7dfb72d088b5dbd21149a597b0648f7c2028  WORKSPACE/runs/2026-12-02-1149/attempts/kdsm-sibling/out/lift_k5_n4.ksm
+k=5 n=4 acceptable_families=8 matchings=22 weakly_stable=0 witness=None
+e084d290078b94d4aaecc583b114669c6704f087dd911062ec32e3738f0d2d57  WORKSPACE/runs/2026-12-02-1149/attempts/kdsm-sibling/out/lift_k6_n4.ksm
+k=6 n=4 acceptable_families=8 matchings=22 weakly_stable=0 witness=None
+c48444588776fa426b56b5fd5f46ddabd25368d06764981b40c1545f61b18435  WORKSPACE/runs/2026-12-02-1149/attempts/kdsm-sibling/out/lift_k7_n4.ksm
+k=7 n=4 acceptable_families=8 matchings=22 weakly_stable=0 witness=None

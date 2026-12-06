@@ -1,0 +1,84 @@
+# Index of claim/outputs and claim/author_code: source of every file (WORKSPACE = the author's workspace)
+
+Every file is a byte copy of the source named, except the publication copies listed in claim/PUBLICATION_COPIES.txt.
+Lens folders: runs/2026-12-02-1149/attempts/{k-n3, k-n3-2} (run P5), runs/2026-12-02-1638/attempts/{kn3-cert, tm3-c}
+(this run), runs/2026-12-02-1349/claim (KDSMI4 claim). 'NOT NEEDED' marks the enc2 cross-check, which the claim does not rest on.
+
+- author_code/kk_tops.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/kk_tops.py -- writes the k = 5 CNFs (case 3k: --tops 15; case C2: --c2); byte-identical to P5 k-n3 code/kk_tops.py
+- author_code/kcegar_tops.py : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/code/kcegar_tops.py -- wrote the k = 6 case-3k CNF (--tops3k --dump); WITHHOLD in packages
+- author_code/kcegar_multi.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/kcegar_multi.py -- wrote the k = 6 case-C2 CNF (--c2 --multi 8 --stream); byte-identical to P5 k-n3-2 code; WITHHOLD in packages
+- author_code/stream_drat.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/stream_drat.py -- glucose4 proof streamed into drat-trim (P5 runs)
+- author_code/stream_cube.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/stream_cube.py -- one CNF (+ optional cube units) solved by cadical195, binary proof streamed into drat-trim -i
+- author_code/stream_cube2.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/stream_cube2.py -- same, the CNF fed to drat-trim through a FIFO from the .gz (no uncompressed copy)
+- author_code/run_cubes.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/run_cubes.py -- cube driver: all 2^j sign patterns of the cube variables, one CUBE_VERDICT line each
+- author_code/check_cover.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/check_cover.py -- stdlib re-checker of the cube cover and of every drat-trim log (strict log rules)
+- author_code/enc2.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/enc2.py -- second, separately written encoding (cross-check only, not needed for the claim)
+- author_code/indep_check.py : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/indep_check.py -- exhaustive checker of a .ksm instance (all families, all matchings); shares no code with the generators
+- author_code/proof_n2_check.py : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/code/proof_n2_check.py -- builds the matching prescribed by the n = 2 proof for every n = 2 instance and scans for blockers (k = 2..5)
+- author_code/bf.py : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/code/bf.py -- brute force over all n = 2 instances (k = 3, 4)
+- author_code/tm.py : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/code/tm.py -- P5 transfer monoid at n = 2 (all k, periodicity)
+- author_code/tmc.c : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/code/tmc.c -- tm3-c transfer monoid in C (n = 2 run used here: tmc2 full)
+- author_code/replay.py : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/code/replay.py -- tm3-c separately written stdlib replay of the n = 2 dumps
+- author_code/subdivide.py : WORKSPACE/runs/2026-12-02-1349/claim/author_code/subdivide.py -- KDSMI4 subdivision lift generator (wrote lift_k5_n4.ksm, lift_k6_n4.ksm); docstring edited after the first NOVELTY round (credit), code lines unchanged
+- author_code/enum_kdsmi.c : WORKSPACE/runs/2026-12-02-1349/claim/author_code/enum_kdsmi.c -- KDSMI4 exhaustive enumerator in C (lift checks of KDSMI4)
+- outputs/n_le_2/proof_n2_check_k2.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/proof_n2_check_k2.log -- prescribed matching never blocked, k = 2
+- outputs/n_le_2/proof_n2_check_k3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/proof_n2_check_k3.log -- k = 3
+- outputs/n_le_2/proof_n2_check_k4.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/proof_n2_check_k4.log -- k = 4
+- outputs/n_le_2/proof_n2_check_k5.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/proof_n2_check_k5.log -- k = 5
+- outputs/n_le_2/bf_n2_k3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/bf_n2_k3.log -- brute force k = 3
+- outputs/n_le_2/bf_n2_k4.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/bf_n2_k4.log -- brute force k = 4
+- outputs/n_le_2/tm_n2.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/tm_n2.log -- P5 transfer monoid, n = 2
+- outputs/n_le_2/tm3c_n2/n2.log : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2.log -- tm3-c tmc2 full run, n = 2
+- outputs/n_le_2/tm3c_n2/replay_n2.log : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/replay_n2.log -- tm3-c Python replay
+- outputs/n_le_2/tm3c_n2/n2_R0.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R0.txt -- tm3-c dump R_0
+- outputs/n_le_2/tm3c_n2/n2_R1.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R1.txt -- tm3-c dump R_1
+- outputs/n_le_2/tm3c_n2/n2_R2.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R2.txt -- tm3-c dump R_2
+- outputs/n_le_2/tm3c_n2/n2_R3.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R3.txt -- tm3-c dump R_3
+- outputs/n_le_2/tm3c_n2/n2_R4.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R4.txt -- tm3-c dump R_4
+- outputs/n_le_2/tm3c_n2/n2_R5.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R5.txt -- tm3-c dump R_5
+- outputs/n_le_2/tm3c_n2/n2_R6.txt : WORKSPACE/runs/2026-12-02-1638/attempts/tm3-c/result/n2_allk/n2_R6.txt -- tm3-c dump R_6
+- outputs/k5n3/drat_k5n3_3k_cadical195.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k5n3/drat_k5n3_tops15_cad195.txt -- k = 5 case 3k, drat-trim log (cadical195 proof)
+- outputs/k5n3/k5n3_3k_cadical195_stream.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5n3_tops15_cad195_stream.log -- k = 5 case 3k, driver log
+- outputs/k5n3/drat_k5n3_c2_cadical195.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k5n3/drat_k5c2_cad195.txt -- k = 5 case C2, drat-trim log (cadical195 proof)
+- outputs/k5n3/k5n3_c2_cadical195_stream.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5c2_cad195_stream.log -- k = 5 case C2, driver log
+- outputs/k5n3/k5c2_cnf_sha256.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5c2_cnf_sha256.txt -- sha256 of the k = 5 C2 CNF as checked
+- outputs/k5n3/P5_kk_tops15_k5n3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/kk_tops15_k5n3.log -- P5: CNF generation and solve, case 3k
+- outputs/k5n3/P5_kk_c2_k5n3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/kk_c2_k5n3.log -- P5: CNF generation and solve, case C2
+- outputs/k5n3/P5_drat_tops15_k5n3_glucose4.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/drat_tops15_k5n3.txt -- P5: drat-trim log (glucose4 proof), case 3k
+- outputs/k5n3/P5_drat_c2_k5n3_glucose4.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/drat_c2_k5n3.txt -- P5: drat-trim log (glucose4 proof), case C2
+- outputs/k5n3/P5_stream_tops15_k5n3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/stream_tops15_k5n3.log -- P5: driver log
+- outputs/k5n3/P5_stream_c2_k5n3_glucose.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/stream_c2_k5n3_glucose.log -- P5: driver log
+- outputs/k5n3/P5_case_cnf_sha256.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/case_cnf_sha256.txt -- P5: sha256 of both k = 5 CNFs
+- outputs/k6n3_3k/drat_k6n3_3k_cadical195.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k6n3_tops3k/drat_k6n3_tops3k_cad195.txt -- k = 6 case 3k, drat-trim log (cadical195 proof)
+- outputs/k6n3_3k/k6n3_3k_cadical195_stream.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k6n3_tops3k_cad195_stream.log -- driver log
+- outputs/k6n3_3k/P5_kcegar_tops3k_k6n3_dump.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/kcegar_tops3k_k6n3_dump.log -- P5: CEGAR run that wrote the CNF
+- outputs/k6n3_3k/P5_k6_tops3k_cnf_sha256.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/k6_tops3k_cnf_sha256.txt -- P5: sha256 of the CNF
+- outputs/k6n3_3k/P5_stream_tops3k_k6n3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/stream_tops3k_k6n3.log -- P5: glucose4 driver log
+- outputs/k6n3_3k/P5_drat_tops3k_k6n3_glucose4.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/drat_tops3k_k6n3.txt -- P5: drat-trim log (glucose4 proof); has 'deleted clause ... does not occur' WARNING lines, so it fails the strict log rule; the claim uses the cadical195 log
+- outputs/k6n3_c2/cubes_k6c2_summary.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k6n3_c2/cubes_k6c2_summary.txt -- 64 CUBE_VERDICT lines
+- outputs/k6n3_c2/check_cover.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k6n3_c2/check_cover.txt -- check_cover.py on the saved logs (tar.gz)
+- outputs/k6n3_c2/check_cover_k6c2_dir.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/check_cover_k6c2_dir.txt -- check_cover.py on the log folder
+- outputs/k6n3_c2/drat_verdict_lines.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k6n3_c2/drat_verdict_lines.txt -- count of verdict lines
+- outputs/k6n3_c2/cubes_k6c2_veriftime.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/cubes_k6c2_veriftime.txt -- sum and max of drat-trim verification times
+- outputs/k6n3_c2/cubes_k6c2_w0.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/cubes_k6c2_w0.log -- worker 0 end line
+- outputs/k6n3_c2/cubes_k6c2_w1.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/cubes_k6c2_w1.log -- worker 1 end line
+- outputs/k6n3_c2/drat_logs.tar.gz : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/k6n3_c2/drat_logs.tar.gz -- the 64 drat-trim logs as saved by the lens (byte copy)
+- outputs/k6n3_c2/P5_kcegar_multi8_c2_k6n3.log : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3-2/out/kcegar_multi8_c2_k6n3.log -- P5 k-n3-2: CEGAR run that wrote the CNF
+- outputs/k6n3_c2/P5_c2_k6n3_multi8_cnf_sha256.txt : WORKSPACE/runs/2026-12-02-1149/attempts/k-n3-2/out/c2_k6n3_multi8_cnf_sha256.txt -- P5 k-n3-2: sha256 of the CNF
+- outputs/strict_single_logs.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/strict_single_logs.txt -- strict log check of the single-CNF drat-trim logs (lens kn3-cert)
+- outputs/lifts/indep_lifts_k5_k6_k7.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/indep_lifts_k5_k6_k7.txt -- indep_check.py on the lifts (k = 7 line not part of the claim)
+- outputs/lifts/KDSMI4_lift_checks.txt : WORKSPACE/runs/2026-12-02-1349/claim/outputs/lift_checks.txt -- KDSMI4 claim: enum_kdsmi.c on the lifts k = 5..8 (k = 7, 8 not part of this claim)
+- outputs/crosscheck_enc2/drat_enc2_k5n3_c2.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/enc2_k5n3_c2/drat_enc2_k5n3_c2.txt -- NOT NEEDED FOR THE CLAIM: enc2 k = 5 C2 drat-trim log
+- outputs/crosscheck_enc2/enc2_k5_c2.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k5_c2.log -- NOT NEEDED: enc2 k = 5 C2 CEGAR log
+- outputs/crosscheck_enc2/enc2_k5n3_c2_stream.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k5n3_c2_stream.log -- NOT NEEDED: driver log
+- outputs/crosscheck_enc2/enc2_k6_c2.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k6_c2.log -- NOT NEEDED: enc2 k = 6 C2 CEGAR log
+- outputs/crosscheck_enc2/cubes_enc2k6c2_summary.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/enc2_k6n3_c2/cubes_enc2k6c2_summary.txt -- NOT NEEDED: 64 cube verdicts
+- outputs/crosscheck_enc2/check_cover_enc2k6c2.txt : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/enc2_k6n3_c2/check_cover_enc2k6c2.txt -- NOT NEEDED: cover check
+- outputs/crosscheck_enc2/drat_logs_enc2k6c2.tar.gz : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/result/enc2_k6n3_c2/drat_logs.tar.gz -- NOT NEEDED: the 64 drat-trim logs
+- outputs/crosscheck_enc2/enc2_k3_c2.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k3_c2.log -- NOT NEEDED: validation k = 3 C2 (must find a counterexample)
+- outputs/crosscheck_enc2/enc2_k3_c2.ksm : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k3_c2.ksm -- NOT NEEDED: the k = 3 counterexample found
+- outputs/crosscheck_enc2/indep_enc2_k3_c2.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/indep_enc2_k3_c2.log -- NOT NEEDED: indep_check on it
+- outputs/crosscheck_enc2/enc2_k3_3k.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k3_3k.log -- NOT NEEDED: validation
+- outputs/crosscheck_enc2/enc2_k4_c2.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k4_c2.log -- NOT NEEDED: validation
+- outputs/crosscheck_enc2/enc2_k4_3k.log : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k4_3k.log -- NOT NEEDED: validation
+- outputs/k6n3_c2/cube_logs/drat_*.txt (64 files) : WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/cubes_k6c2_logs/ -- one drat-trim log per cube (the same 64 logs as in drat_logs.tar.gz, unpacked)

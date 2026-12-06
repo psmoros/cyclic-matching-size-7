@@ -1,0 +1,3 @@
+k=5 n=3 matchings=5428 vars=59229 clauses=301064 gen_s=0.5
+cnf_sha256 a4250e93bef14620b21596d888623677423682db65d835062630db9d2cad542d
+result=UNSAT solve_s=29.1

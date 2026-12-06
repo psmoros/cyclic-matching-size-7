@@ -1,0 +1,23 @@
+# kernel H (Lerner Fig. 8) as fixed prefixes, 4 fully free agents per gender
+7
+0 2  # K0
+1 0  # K3
+1  # K6
+-  # F0_0
+-  # F0_1
+-  # F0_2
+-  # F0_3
+0 1  # K1
+1 2 0  # K4
+2  # K7
+-  # F1_0
+-  # F1_1
+-  # F1_2
+-  # F1_3
+1  # K2
+0 1  # K5
+0 2  # K8
+-  # F2_0
+-  # F2_1
+-  # F2_2
+-  # F2_3

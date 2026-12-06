@@ -1,0 +1,205 @@
+[
+ {
+  "k": 18,
+  "matchings": 172,
+  "vars": 2592,
+  "base_clauses": 6157,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "6ea8bc4f1278f1a5a3cf8fc2080dac47446c98c3a814711a201d48457ffaf661",
+  "proof_sha256": "ae32a6d9bd7eb4059b6dccc9379dd03271614f6fd612b4b99cee16a614220f21",
+  "proof_bytes": 112354786,
+  "files_kept": [
+   "k18.cnf.gz"
+  ],
+  "enum_seconds": 8.69,
+  "total_seconds": 81.55,
+  "class_list": []
+ },
+ {
+  "k": 19,
+  "matchings": 172,
+  "vars": 2572,
+  "base_clauses": 6117,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "f0ea6f46e3d1e8ab585bbca8fa7be7cd677c5046e1d84e07b3a02ca0da2f4ff5",
+  "proof_sha256": "1503ee521a95feb175ce995b279dfe60658ebd722f173735fb84cc6ddf4789ea",
+  "proof_bytes": 123229365,
+  "files_kept": [
+   "k19.cnf.gz"
+  ],
+  "enum_seconds": 11.27,
+  "total_seconds": 98.64,
+  "class_list": []
+ },
+ {
+  "k": 20,
+  "matchings": 172,
+  "vars": 2548,
+  "base_clauses": 6069,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "68722bb4becd35d161284407877d7ddb6ba76bc1b740b0e59913e7506910ce95",
+  "proof_sha256": "088c09ee0872367caa9f44ab562b91bf37d4c3ecd17b760786f6f48e49983888",
+  "proof_bytes": 120894782,
+  "files_kept": [
+   "k20.cnf.gz"
+  ],
+  "enum_seconds": 11.21,
+  "total_seconds": 96.12,
+  "class_list": []
+ },
+ {
+  "k": 21,
+  "matchings": 172,
+  "vars": 2520,
+  "base_clauses": 6013,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "cc66a86c80af923f7a81210362b4cdaa08ce515324f6bff6e4e31367c0297363",
+  "proof_sha256": "7359f68bd70746b2f42e9cbe1899b28e76c4a0b278653c158d78feb7f2360e4f",
+  "proof_bytes": 94282161,
+  "files_kept": [
+   "k21.cnf.gz"
+  ],
+  "enum_seconds": 7.36,
+  "total_seconds": 64.41,
+  "class_list": []
+ },
+ {
+  "k": 22,
+  "matchings": 172,
+  "vars": 2488,
+  "base_clauses": 5949,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "b92c391123176841dfc093e5c34f19ad671358cc8c06ef93e0c50e2ef58f7b62",
+  "proof_sha256": "5ab5643ede84ab1bf45a3094d622791df658221be5c89606f7d64249bd506ce5",
+  "proof_bytes": 54379727,
+  "files_kept": [
+   "k22.cnf.gz"
+  ],
+  "enum_seconds": 3.96,
+  "total_seconds": 35.0,
+  "class_list": []
+ },
+ {
+  "k": 23,
+  "matchings": 172,
+  "vars": 2452,
+  "base_clauses": 5877,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "4a3e668a34db89940affba804628e608433b72d4e0c83904fd9a5aefbbfb3045",
+  "proof_sha256": "e94557f07f560041fd3bfd47fc2725ddc24594ff9884c0a70e9b696fa0253a08",
+  "proof_bytes": 25065147,
+  "files_kept": [
+   "k23.cnf.gz"
+  ],
+  "enum_seconds": 1.72,
+  "total_seconds": 13.68,
+  "class_list": []
+ },
+ {
+  "k": 24,
+  "matchings": 172,
+  "vars": 2412,
+  "base_clauses": 5797,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "826e3ab5f8dcb1583056225648ad9e7de3be97e2c06cc67e248627e5cd01f644",
+  "proof_sha256": "5a49222f9604ce591fcfe4ace349da2dc75878af62fc1edc7fa4da0abc6296c3",
+  "proof_bytes": 9845322,
+  "files_kept": [
+   "k24.cnf.gz"
+  ],
+  "enum_seconds": 0.72,
+  "total_seconds": 4.51,
+  "class_list": []
+ },
+ {
+  "k": 25,
+  "matchings": 172,
+  "vars": 2368,
+  "base_clauses": 5709,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "97a374909193b1a45ec03ca2b9142450ddc54ae00e2ccbce57d9d42ceab3e4f0",
+  "proof_sha256": "8bbad994fc1f7ae089a48caaa582edcb0ffc141b5594ddb86c5c6aa479be494d",
+  "proof_bytes": 1313567,
+  "files_kept": [
+   "k25.drat.gz",
+   "k25.cnf.gz"
+  ],
+  "enum_seconds": 0.18,
+  "total_seconds": 0.6,
+  "class_list": []
+ },
+ {
+  "k": 26,
+  "matchings": 172,
+  "vars": 2294,
+  "base_clauses": 5587,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "217eb851d65625c358337a5d87c55a85718ee2c80e238fb67f2bacaa03765bca",
+  "proof_sha256": "4cac9dd3f25afe2d344dd3cddd7aa1d965a3ad1eac1f9cdde0d6cc33d3b6905c",
+  "proof_bytes": 197456,
+  "files_kept": [
+   "k26.drat.gz",
+   "k26.cnf.gz"
+  ],
+  "enum_seconds": 0.02,
+  "total_seconds": 0.12,
+  "class_list": []
+ },
+ {
+  "k": 27,
+  "matchings": 172,
+  "vars": 2268,
+  "base_clauses": 5536,
+  "models_enumerated": 0,
+  "classes": 0,
+  "labelled_blocked": 0,
+  "final_solve": "UNSAT",
+  "drat_trim": "s VERIFIED",
+  "cnf_sha256": "48fd6e359e4b8d0b602aa8656b2c08ef412127acf6f61b4d3267485d379f24cd",
+  "proof_sha256": "3795cbae7aaf6b8782c52ed0c2b4bd740eb3fe7f36c8a342e2615bf2023b347e",
+  "proof_bytes": 38488,
+  "files_kept": [
+   "k27.drat.gz",
+   "k27.cnf.gz"
+  ],
+  "enum_seconds": 0.01,
+  "total_seconds": 0.06,
+  "class_list": []
+ }
+]

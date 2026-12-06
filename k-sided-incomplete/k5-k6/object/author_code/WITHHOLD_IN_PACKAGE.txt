@@ -1,0 +1,16 @@
+# Files of claim/ that must be WITHHELD from any outbox package (claim KDSMI56)
+
+Why: these two programs descend from lens kdsm-sibling's kcegar.py and still contain an option that implements an
+unpublished pruning rule of the author's other, unfinished work (not used for any CNF of this claim). The claim does
+not need them: it rests on the CNF files in objects/ (verified by drat-trim) and on the written soundness argument
+(PROOFS.md E1); these programs only wrote two of the CNFs. Ship each as a line of object/WITHHELD.md (path, size,
+sha256), as KDSMI4's package did.
+
+author_code/kcegar_tops.py  54d99a545714b88a3fe3a60367b54af864f37d7de1bc40f9b694f40d2a05501e  (wrote objects/k6n3_3k.cnf.gz)
+author_code/kcegar_multi.py  4a1839bbc32fb379414dc63759dc4c4865f3cb3e8f57273c38b196b9deff7212  (wrote objects/k6n3_c2.cnf.gz)
+
+Ship with one disclosed edit: author_code/kk_tops.py (sha256 9f7803598a887a739433987727d354179fb6cd5cf0fb705685b0d41ec9ca11b9)
+contains no code of that rule, but two comments (lines 120 and 196) name the top-family argument (PROOFS.md S2) by the
+author's internal name of that rule; the package builder ships a publication copy in which those two comments read
+"top-family argument, PROOFS.md S2" instead (original sha256 above, listed in object/PUBLICATION_COPIES.txt).
+Every other file of claim/ may ship (files over 1 MB are listed in object/LARGE_FILES.md instead of being copied).

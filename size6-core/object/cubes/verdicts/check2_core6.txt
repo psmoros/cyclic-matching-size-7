@@ -1,0 +1,8 @@
+CHECK2 CORE6_H_S0 matchings=3004 outer_clauses=73475 sat=False
+CHECK2 CORE6_H_S1 matchings=2540 outer_clauses=69831 sat=False
+CHECK2 CORE6_K3_00_S0 matchings=2644 outer_clauses=71306 sat=False
+CHECK2 CORE6_K3_00_S1 matchings=2148 outer_clauses=68506 sat=False
+CHECK2 CORE6_K3_02_S0 matchings=2564 outer_clauses=72528 sat=False
+CHECK2 CORE6_K3_02_S1 matchings=2508 outer_clauses=71443 sat=False
+CHECK2 K6_all matchings=1180 outer_clauses=23981 sat=False
+DONE

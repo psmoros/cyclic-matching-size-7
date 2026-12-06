@@ -1,0 +1,1 @@
+k=4 n=4 acceptable_families=8 matchings=22 weakly_stable=0

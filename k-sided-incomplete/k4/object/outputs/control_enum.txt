@@ -1,0 +1,2 @@
+STABLE matching: (1,2,0,0) (3,0,3,1)
+k=4 n=4 acceptable_families=7 matchings=18 weakly_stable=2

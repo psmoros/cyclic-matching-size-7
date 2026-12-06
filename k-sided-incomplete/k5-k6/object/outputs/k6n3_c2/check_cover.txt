@@ -1,0 +1,1 @@
+COVER_OK j=6 cubes=64 all UNSAT with drat-trim s VERIFIED; extra cubes in summary (ignored): 0

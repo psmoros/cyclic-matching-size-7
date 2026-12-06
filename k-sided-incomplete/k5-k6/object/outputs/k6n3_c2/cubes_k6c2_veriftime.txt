@@ -1,0 +1,1 @@
+sum_verif_s 1354.77 max_verif_s 175.806

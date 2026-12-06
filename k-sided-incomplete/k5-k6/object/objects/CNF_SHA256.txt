@@ -1,0 +1,8 @@
+# sha256 of the UNCOMPRESSED CNF inside each .cnf.gz of objects/ (gzip -dc FILE | shasum -a 256), and its DIMACS header.
+7a27c1c78fd4a4f080955393b1830a0b7a4ebe0c1c6708d34a86ed2cc6c0b056  k5n3_3k.cnf.gz  p cnf 59229 301078
+a4250e93bef14620b21596d888623677423682db65d835062630db9d2cad542d  k5n3_c2.cnf.gz  p cnf 59229 301064
+5ea20b70833500d9204837d6662dccac77ddaec2690e7dc7119786a7117188f1  k6n3_3k.cnf.gz  p cnf 154698 929263
+d37b29cb9c9844f016d23ff9ddf927f6747d9c4b12023aa9681f6d3135bcde4f  k6n3_c2.cnf.gz  p cnf 261846 1574676
+# cross-check only (second encoding, NOT NEEDED FOR THE CLAIM):
+f007492e511a3e4ca2f87db61d666f05c2d12e5cfbf30a7f2589d7d1a3ef7571  crosscheck_enc2/enc2_k5n3_c2.cnf.gz  p cnf 39134 197531
+025c4bff393279aa4949a52f83400f6b0604875b167e83ec37479188e8af7c81  crosscheck_enc2/enc2_k6n3_c2.cnf.gz  p cnf 260934 1569877

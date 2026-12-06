@@ -1,0 +1,5 @@
+result/k7n3_tops3k/drat_k7n3_tops3k.txt | c parsing input formula with 870199 variables and 6094366 clauses | warnings=0 formula_empty=0 trivial=0 detected=1 | s VERIFIED | c verification time: 211.455 seconds
+result/enc2_k5n3_c2/drat_enc2_k5n3_c2.txt | c parsing input formula with 39134 variables and 197531 clauses | warnings=0 formula_empty=0 trivial=0 detected=1 | s VERIFIED | c verification time: 51.453 seconds
+result/k6n3_tops3k/drat_k6n3_tops3k_cad195.txt | c parsing input formula with 154698 variables and 929263 clauses | warnings=0 formula_empty=0 trivial=0 detected=1 | s VERIFIED | c verification time: 12.825 seconds
+result/k5n3/drat_k5c2_cad195.txt | c parsing input formula with 59229 variables and 301064 clauses | warnings=0 formula_empty=0 trivial=0 detected=1 | s VERIFIED | c verification time: 85.111 seconds
+result/k5n3/drat_k5n3_tops15_cad195.txt | c parsing input formula with 59229 variables and 301078 clauses | warnings=0 formula_empty=0 trivial=0 detected=1 | s VERIFIED | c verification time: 2.684 seconds

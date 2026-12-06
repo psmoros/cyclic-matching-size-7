@@ -1,0 +1,8 @@
+Labels for kk2_n2_drat.txt (added by the main session at 2026-12-02T14:38:52Z after the self-break review; re-run of
+author_code/kk2.py with --solver glucose4, proof files deleted afterwards):
+- first block (proof bytes 23921, "s VERIFIED"): K = 4, N = 2; kk2 printed "K=4 N=2 matchings=25 vars=256 clauses=937
+  cnf_sha256=e6270bb5b72fc4e77cffe5ae79b52fe7d8d7b5d5471ec6e65086486177daf047"; the re-run proof was 23921 bytes.
+- second block (proof bytes 54667, "s VERIFIED"): K = 5, N = 2; kk2 printed "K=5 N=2 matchings=49 vars=524
+  clauses=2389 cnf_sha256=506e1b1dedda92afdefc287aee5231d9cf28fad7b62f9abd6462d30382bc4fdc"; the re-run proof was
+  54667 bytes.
+The number line in each block is the size in bytes of the DRAT proof file that drat-trim checked.

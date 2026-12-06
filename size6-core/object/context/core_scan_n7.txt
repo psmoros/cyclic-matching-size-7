@@ -1,0 +1,3 @@
+top-core (agent sets, segment lengths) found: 4
+distinct cores (agent sets, family sets): 1
+  agents men [0, 1, 2] women [0, 1, 2] dogs [0, 1, 2] families 7

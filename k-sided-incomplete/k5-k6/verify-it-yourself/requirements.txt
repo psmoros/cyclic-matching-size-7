@@ -1,0 +1,2 @@
+# none for the default tier: Python 3.8+ standard library only
+# optional drat tier: python-sat (any Python with pysat, SAT_PY) and drat-trim (DRAT_TRIM)

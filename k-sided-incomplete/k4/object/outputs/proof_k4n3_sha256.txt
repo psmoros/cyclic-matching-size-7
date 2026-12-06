@@ -1,0 +1,2 @@
+PUBLICATION COPY of claim/outputs/proof_k4n3_sha256.txt made by the package builder (original sha256 3bc0cefcb2d421acbe5c758264fb50a266afb0d803d496568306347dea7f87f4, in object/SHA256SUMS). Differences from the original, and nothing else: this first line was added, and every occurrence of the temporary-folder prefix (slash, the letters tmp, slash) was replaced by 'TMPDIR/'.
+97958488105c96652f517be7a11bccfec6bfe6e30a8b5f486fc8c1cef1b7c2cd  TMPDIR/kdsm_k4n3.drat

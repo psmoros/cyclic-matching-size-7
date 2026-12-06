@@ -6,10 +6,10 @@
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[C]{\small Review draft, 1 December 2026}
+\fancyhead[C]{\small Review draft, version 1.1, 6 December 2026}
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\small Review draft, 1 December 2026}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\small Review draft, version 1.1, 6 December 2026}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
 \emergencystretch=3em
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -29,7 +29,10 @@ instance without one has size 20 (Lerner, 2023), and a recent preprint gives siz
 instance of size at most 5 has a weakly stable matching (Pashkovich and Poirrier, 2020), the least size of an
 instance without one is 6 or 7. The claim is a finite statement about $7!^2 = 25{,}401{,}600$ matchings. It is checked
 by exhaustive search and by a propositional refutation with a machine-checked proof; the programs and the proof file
-accompany this note.
+accompany this note. Version 1.1 adds Section~\ref{sec:v11}: every instance of size 6 that contains a core of size 3
+has a weakly stable matching (computer-assisted); two further instances of size 7, posted by Atashbar on 3 December
+2026, are recorded; and a related question of Lerner and Lerner for more than three kinds of agents is answered for
+four, five and six kinds.
 \end{abstract}
 \maketitle
 
@@ -53,7 +56,8 @@ The instance $I_7$ of Table~\ref{tab:inst}, with $n=7$, has no weakly stable mat
 \begin{corollary}
 $6\le n_{\min}\le 7$.
 \end{corollary}
-Whether an instance of size 6 without a weakly stable matching exists is open.
+Whether an instance of size 6 without a weakly stable matching exists is open; Section~\ref{sec:v11} settles the
+instances of size 6 that contain a core.
 
 \begin{table}[H]
 \centering
@@ -105,18 +109,81 @@ one, add a constraint that excludes the reason, and repeat. Instances of sizes 1
 We do not claim that 7 is the least size, that $I_7$ is unique or canonical in any sense, or that this route is the
 only one. The result has not been peer reviewed. Comments and corrections are very welcome.
 
+\section{Added in version 1.1 (6 December 2026)}\label{sec:v11}
+Sections 1 to 3 are unchanged from version 1.0, which was posted on 2 December 2026 (UTC) at
+\url{https://doi.org/10.5281/zenodo.24736252}. The three items below are new. Each is computer-assisted, and none has
+been peer reviewed.
+
+\subsection*{Two further instances of size 7}
+On 3 December 2026 Atashbar posted versions 2.0 and 2.1 of his preprint \cite{Atashbar2}. They contain two instances
+of size 7 with no weakly stable matching; his note says they were found by a counterexample-guided search that starts
+from a core at the top of nine lists, as in Section 3 above. We ran \texttt{verify.py} on both and it finds no weakly
+stable matching in either. Neither is the instance $I_7$ in another guise: the program
+\texttt{compare\_instances.py} tests every renaming of the agents within each kind, combined with every rotation of
+the three kinds, and finds no correspondence between $I_7$ and either of his instances, or between his two. So at
+least three essentially different instances of size 7 are known.
+
+\subsection*{Size 6: instances with a core}
+Take three men, three women and three dogs, and give each of these nine agents a list, possibly empty, of some of the
+three agents of the next kind. In this small instance with incomplete lists, a matching is a set of disjoint triples
+in which each member lists the next; agents may stay single; and a triple of this kind blocks a matching if each of
+its members is single or strictly prefers the triple. Lerner \cite{Lerner} gives such an instance with no weakly
+stable matching and builds his constructions on it. We say that a complete instance \emph{contains a core of size 3}
+if, for some nine agents (three of each kind), each of them has at the top of its list a possibly empty run of agents
+among the nine, and these runs form an instance with incomplete lists that has no weakly stable matching in the sense
+just described. The instance $I_7$ contains such a core.
+
+\begin{theorem}[computer-assisted]\label{thm:six}
+Every complete instance of size 6 that contains a core of size 3 has a weakly stable matching.
+\end{theorem}
+The proof has two computed parts; the precise definitions and the written argument that ties them together are in
+\texttt{size6-core/object/CLAIM.md} and \texttt{coverage.md}. First, an exhaustive census: up to renaming agents and
+rotating the kinds, there are exactly three instances of size 3 with incomplete lists, no weakly stable matching and
+no superfluous list entry; one of them is Lerner's. Second, for these three classes the instances of size 6 with the
+core on top are covered by six propositional formulas, each of which a SAT solver finds unsatisfiable, with a
+refutation accepted by \texttt{drat-trim} \cite{drat}. The script \texttt{size6-core/verify-it-yourself/run\_checks.sh}
+(Python standard library only) re-checks the three classes and rebuilds the six formulas from their definitions; it
+does not re-run the census or the refutations, whose proof files are too large to ship (commands are in
+\texttt{size6-core/object/REPRODUCE.md}). Nothing is claimed about instances of size 6 without a core, so
+$n_{\min}\in\{6,7\}$ stands. Version 2.0 of \cite{Atashbar2} reports a computation, not stated as a claim, for what
+appears to be the same class of instances.
+
+\subsection*{More than three kinds of agents, incomplete lists}
+Lerner and Lerner \cite{LL} study $k$ kinds of agents in a cycle, each agent ranking a subset of the next kind. For
+every $k>2$ they construct an instance with five agents of each kind and no weakly stable matching, and write that the
+cases of three and four agents of each kind remain open. With the conventions fixed in
+\texttt{k-sided-incomplete/k4/object/CLAIM.md}:
+\begin{itemize}
+\item for $k=4$ there is an explicit instance with four agents of each kind and no weakly stable matching, and
+subdividing it gives one for every $k\ge4$ (written argument in the folder; the instances for $k=4,\dots,8$ were
+checked by exhaustive enumeration with two separately written programs);
+\item for $k=4$, $5$ and $6$, every instance with at most three agents of each kind has a weakly stable matching
+(SAT refutations accepted by \texttt{drat-trim}; this half was checked inside the automated workflow and not by a
+further separately written program).
+\end{itemize}
+So, in that model, the least number of agents of each kind for which some instance has no weakly stable matching is
+exactly $4$ for $k=4,5,6$ and at most $4$ for every $k\ge7$. The folders \texttt{k-sided-incomplete/k4} and
+\texttt{k-sided-incomplete/k5-k6} hold the instances, the formulas and a checking script each.
+
+The three folders are the working packages of the automated workflow, shipped as they were checked; their text uses
+the workflow's internal labels.
+
 \section*{Credit and AI assistance}
 The problem is Knuth's \cite{Knuth}. The lower bound $n_{\min}\ge 6$ is due to \cite{BGJK,ESS,PP}, the first
 counterexample to \cite{LP}, and the building block and the previous published record to Lerner \cite{Lerner}; the
-size-13 instance is Atashbar's \cite{Atashbar}.
+size-13 instance is Atashbar's \cite{Atashbar}, as are the two further instances of size 7 \cite{Atashbar2}. The question for $k$
+kinds of agents is Lerner and Lerner's \cite{LL}.
 
 The instance, the programs and the text of this note were produced with Claude (Anthropic), running in an automated
 workflow set up and directed by the author, and were re-checked there by separate review passes and separately
 written programs. The claim and its presentation remain the author's responsibility.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{Atashbar} T.~Atashbar, An instance of size 13 with no weakly stable matching for three-sided matching with
 cyclic preferences, preprint, Hexagon 2612.00098v1 (2026), \url{https://hexagonmath.org/2612.00098v1}.
+\bibitem{Atashbar2} T.~Atashbar, An instance of size 7 with no weakly stable matching for three-sided matching with
+cyclic preferences, preprint, versions 2.0 and 2.1, Zenodo, 3 December 2026,
+\url{https://doi.org/10.5281/zenodo.24765462} and \url{https://doi.org/10.5281/zenodo.24798973}.
 \bibitem{BGJK} E.~Boros, V.~Gurvich, S.~Jaslar, D.~Krasner, Stable matchings in three-sided systems with cyclic
 preferences, Discrete Mathematics 289 (2004).
 \bibitem{ESS} K.~Eriksson, J.~Sj\"ostrand, P.~Strimling, Three-dimensional stable matching with cyclic preferences,
@@ -129,6 +196,8 @@ de l'Universit\'e de Montr\'eal, 1976.
 preferences, arXiv:1905.02844 (2019).
 \bibitem{Lerner} E.~Yu.~Lerner, Instances of small size with no weakly stable matching for three-sided problem with
 complete cyclic preferences, Discrete Applied Mathematics (2023), doi:10.1016/j.dam.2023.02.020; arXiv:2107.10102.
+\bibitem{LL} E.~Yu.~Lerner, R.~E.~Lerner, Minimal instances with no weakly stable matching for three-sided problem with
+cyclic incomplete preferences, arXiv:2101.08223v2 (2021).
 \bibitem{PP} K.~Pashkovich, L.~Poirrier, Three-dimensional stable matching with cyclic preferences, Optimization
 Letters 14 (2020); arXiv:1807.05638.
 \end{thebibliography}

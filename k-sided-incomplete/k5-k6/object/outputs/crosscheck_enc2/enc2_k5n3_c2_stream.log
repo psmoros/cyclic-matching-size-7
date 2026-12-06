@@ -1,0 +1,21 @@
+drat-trim pid 34262 cube fifo TMPDIR/kn3c/cubefifo_34261_none.cnf
+vars 39134 clauses 197531 solver cadical195 cube none: UNSAT (solve 17.1 s)
+CUBE_VERDICT cube=none solver=cadical195 result=UNSAT drat=VERIFIED solve_s=17.1 total_s=51.5
+       51.50 real        52.02 user         0.69 sys
+           181092352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               30082  page reclaims
+                  50  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+              697484  messages sent
+              108033  messages received
+                   0  signals received
+               91678  voluntary context switches
+                 535  involuntary context switches
+        165637238816  instructions retired
+         65859750990  cycles elapsed
+            63816352  peak memory footprint

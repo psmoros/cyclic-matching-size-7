@@ -1,0 +1,16 @@
+tmc NN=2 mode=full NP=7 NM=16 state_words=7 lists=5 alpha=25 close=25
+t=0 R_t=1 dump_bytes=16 k=0 bad=0 t_s=0.0
+  gen t+1=1 cand=25 dup=0 dominated=0 removed=0 kept=25 t_s=0.0
+t=1 R_t=25 dump_bytes=441 k=1 bad=0 t_s=0.0
+  gen t+1=2 cand=625 dup=490 dominated=70 removed=11 kept=54 t_s=0.0
+t=2 R_t=54 dump_bytes=1249 k=2 bad=0 t_s=0.0
+  gen t+1=3 cand=1350 dup=807 dominated=474 removed=11 kept=58 t_s=0.0
+t=3 R_t=58 dump_bytes=1331 k=3 bad=0 t_s=0.0
+  gen t+1=4 cand=1450 dup=883 dominated=490 removed=11 kept=66 t_s=0.0
+t=4 R_t=66 dump_bytes=1567 k=4 bad=0 t_s=0.0
+  gen t+1=5 cand=1650 dup=939 dominated=634 removed=11 kept=66 t_s=0.0
+t=5 R_t=66 dump_bytes=1567 k=5 bad=0 t_s=0.0
+  gen t+1=6 cand=1650 dup=939 dominated=634 removed=11 kept=66 t_s=0.0
+t=6 R_t=66 dump_bytes=1567 k=6 bad=0 t_s=0.0
+PERIODIC: R_6 == R_4 (exact text compare); period 2 from t=4
+DONE_PERIODIC t_s=0.0

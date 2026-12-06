@@ -1,0 +1,25 @@
+it=100 cuts=720 vars=26666 clauses=134241 s=0.5
+it=200 cuts=1101 vars=32793 clauses=165257 s=1.0
+it=300 cuts=1347 vars=35587 clauses=179473 s=3.1
+it=400 cuts=1519 vars=37413 clauses=188775 s=6.6
+it=500 cuts=1669 vars=39119 clauses=197455 s=26.8
+ENC2_DUMP TMPDIR/kn3c/enc2_k5n3_c2.cnf.gz sha256(uncompressed)=f007492e511a3e4ca2f87db61d666f05c2d12e5cfbf30a7f2589d7d1a3ef7571
+ENC2_OUTER_UNSAT k=5 case=c2 it=502 cuts=1670 vars=39134 clauses=197531 s=27.8
+       27.83 real        27.70 user         0.12 sys
+           266207232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18205  page reclaims
+                  43  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  10  voluntary context switches
+                 184  involuntary context switches
+        260342898425  instructions retired
+        104885192791  cycles elapsed
+            62095984  peak memory footprint

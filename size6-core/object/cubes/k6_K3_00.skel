@@ -1,0 +1,20 @@
+# kernel-only n=6 from skel/k7_K3_00.skel: kernel on agents 0..2, agents 3..5 free
+6
+0 1
+1 2
+0
+-
+-
+-
+0 2 1
+2 1
+0
+-
+-
+-
+1 2
+1 0
+0
+-
+-
+-

@@ -1,0 +1,10 @@
+k=18 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=112354786 sec=81.5
+k=19 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=123229365 sec=98.6
+k=20 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=120894782 sec=96.1
+k=21 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=94282161 sec=64.4
+k=22 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=54379727 sec=35.0
+k=23 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=25065147 sec=13.7
+k=24 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=9845322 sec=4.5
+k=25 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=1313567 sec=0.6
+k=26 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=197456 sec=0.1
+k=27 models=0 classes=0 blocked=0 final=UNSAT drat=s VERIFIED proof_bytes=38488 sec=0.1

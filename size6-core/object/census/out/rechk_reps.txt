@@ -1,0 +1,6 @@
+K3_00 entries 16 reduced True stable_matching False orbit 648 canon 000118e04bb41389 expected OK nonempty_lists 9 single_deletions 16 with_stable 16
+K3_01 entries 16 reduced True stable_matching False orbit 648 canon 000118e04bd81389 expected OK nonempty_lists 9 single_deletions 16 with_stable 16
+K3_02 entries 16 reduced True stable_matching False orbit 648 canon 000118e04be41389 expected OK nonempty_lists 9 single_deletions 16 with_stable 16
+orbits K3_00 K3_01 disjoint True
+orbits K3_00 K3_02 disjoint True
+orbits K3_01 K3_02 disjoint True

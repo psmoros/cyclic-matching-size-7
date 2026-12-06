@@ -1,0 +1,20 @@
+kk2 K=4 N=3 matchings=946 vars=6954 clauses=28918 cnf_sha256=8c0f9a405b9a0a1bfa7e35ff4cb9ffbaf764a168414165cf6692a14f67ff7d96
+kk2 result=UNSAT solver=cadical153 solve_s=117.6
+      118.34 real        85.91 user         0.48 sys
+           147423232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10224  page reclaims
+                  43  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               78433  involuntary context switches
+        540883367377  instructions retired
+        282201354483  cycles elapsed
+            52658896  peak memory footprint

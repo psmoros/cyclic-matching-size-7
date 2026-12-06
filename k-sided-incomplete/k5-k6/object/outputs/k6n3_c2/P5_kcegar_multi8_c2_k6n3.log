@@ -1,0 +1,25 @@
+it=200 vars=151302 clauses=908436 s=5.5
+it=400 vars=208740 clauses=1254181 s=19.9
+it=600 vars=227921 clauses=1369859 s=40.6
+it=800 vars=240544 clauses=1446060 s=71.7
+it=1000 vars=252664 clauses=1519213 s=133.6
+it=1200 vars=261532 clauses=1572779 s=374.6
+OUTER_UNSAT it=1211 cuts=1210 vars=261846 clauses=1574676 s=492.6
+      492.72 real       482.09 user         4.26 sys
+          1055621120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              104829  page reclaims
+                  58  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  74  voluntary context switches
+              153854  involuntary context switches
+       3318969968939  instructions retired
+       1609282075951  cycles elapsed
+           191005896  peak memory footprint

@@ -1,0 +1,8 @@
+lerner_kernel_fig8.cyc3 canon 000118e04bd81389 entries 16 aut 1 lists [0,1] [1,2] [0] [1,0,2] [2,1] [0] [1,2] [1,0] [0]
+LL_fig2.cyc3 canon 000118e04bd81389 entries 16 aut 1 lists [0,1] [1,2] [0] [1,0,2] [2,1] [0] [1,2] [1,0] [0]
+LL_fig2_plus61.cyc3 canon 000118e04bd89389 entries 17 aut 1 lists [0,1] [1,2] [0,1] [1,0,2] [2,1] [0] [1,2] [1,0] [0]
+LL_fig2_plus72.cyc3 canon 000118e2cdd812cd entries 17 aut 1 lists [0,2] [2,1] [0] [1,0,2] [0,2] [2,1] [1,2] [1,0] [0]
+LL_fig2_plus72_61.cyc3 canon 000118e2cdd8d2cd entries 18 aut 1 lists [0,2] [2,1] [0,2] [1,0,2] [0,2] [2,1] [1,2] [1,0] [0]
+LL_fig3.cyc3 canon 000118e04bb41389 entries 16 aut 1 lists [0,1] [1,2] [0] [0,2,1] [2,1] [0] [1,2] [1,0] [0]
+LL_fig3_swap04_07.cyc3 canon 000118e04be41389 entries 16 aut 1 lists [0,1] [1,2] [0] [0,1,2] [2,1] [0] [1,2] [1,0] [0]
+LL_fig4_size4.cyc3 parse error -2 (note: an empty list cannot be written as a blank line)

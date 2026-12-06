@@ -1,0 +1,4 @@
+# output of the three test_core_cover.py commands of REPRODUCE.md step E, seed 1 (run from claim/ by the claim builder k6-claim, 2026-12-02T02:44Z)
+TEST_CORE_COVER cubes/kernel_only_n6.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000
+TEST_CORE_COVER cubes/k6_K3_00.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000
+TEST_CORE_COVER cubes/k6_K3_02.skel allowed_sets=6 relevant_nonlist=8 positives_covered=2000/2000 negatives_rejected=2000/2000

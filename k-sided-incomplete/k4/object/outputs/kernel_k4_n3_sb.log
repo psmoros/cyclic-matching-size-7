@@ -1,0 +1,23 @@
+PUBLICATION COPY of claim/outputs/kernel_k4_n3_sb.log made by the package builder (original sha256 2724fdb090abbadfe161e63f10ebfcaffcc3ba9d8b5b1f7752f40127edfa1353, in object/SHA256SUMS). Differences from the original, and nothing else: this first line was added, and every occurrence of the temporary-folder prefix (slash, the letters tmp, slash) was replaced by 'TMPDIR/'.
+k=4 n=3 matchings=946 vars=6882 clauses=28270 gen_s=0.0
+cnf_sha256 412e127dbb7bbefae79cadfe6e0e30508b4e96eb80bd6835fc69c725892eb011
+result=UNSAT solve_s=80.2
+proof written TMPDIR/kdsm_k4n3.drat
+       95.35 real        92.54 user         1.99 sys
+           975437824  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               62176  page reclaims
+                  43  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 378  voluntary context switches
+                4534  involuntary context switches
+        965432145616  instructions retired
+        344027808555  cycles elapsed
+           617235632  peak memory footprint

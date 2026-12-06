@@ -1,0 +1,24 @@
+# T. Atashbar's first instance (his I_7, file verification_n7/instance_n7.txt), from version 2.1 of his preprint,
+# https://doi.org/10.5281/zenodo.24798973 (CC BY 4.0). Converted to the format of instance_n7.txt; the lists are unchanged.
+7
+1 3 4 5 0 2 6
+0 1 3 4 5 6 2
+0 2 3 5 4 1 6
+2 1 3 4 5 6 0
+2 1 3 4 5 6 0
+4 5 3 1 6 0 2
+4 0 1 5 6 3 2
+2 0 3 5 4 1 6
+1 2 4 0 5 3 6
+1 2 4 3 5 6 0
+0 3 5 1 6 4 2
+0 3 4 5 6 1 2
+4 3 0 5 6 1 2
+4 3 5 2 1 6 0
+2 3 0 4 1 5 6
+1 2 0 5 6 4 3
+0 1 3 4 5 6 2
+0 3 4 1 5 2 6
+1 3 4 5 6 0 2
+2 3 4 5 6 0 1
+2 5 4 6 1 3 0

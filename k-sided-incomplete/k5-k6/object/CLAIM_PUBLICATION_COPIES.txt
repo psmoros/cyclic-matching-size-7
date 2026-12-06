@@ -1,0 +1,16 @@
+# Disclosed publication copies in claim/ (made by the claim assembler). In each listed file, and nowhere else,
+# every occurrence of the author's workspace folder was replaced by 'WORKSPACE' and every occurrence of the
+# temporary-folder prefix (slash, the letters tmp, slash) by 'TMPDIR/'; nothing else changed.
+# Columns: original sha256, path in claim/, source path.
+286c7dcd5c3a6175fed85d966c40494c2620502805ce8eae127c0e4fa8168641  author_code/run_cubes.py  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/run_cubes.py
+ac9e58770dfe15685fb9a5b336ca6b477f64f9c28e75f19fdc29e6e38a588e12  outputs/k5n3/k5n3_3k_cadical195_stream.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5n3_tops15_cad195_stream.log
+f83ebcfe4b560439039d652c0203952d1a917ed86c1a5078647ae768bd2674f9  outputs/k5n3/k5n3_c2_cadical195_stream.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5c2_cad195_stream.log
+0dcad06a111a18dc830ed87453c52aadcc6f7001b1121abc2bcd80dca2a71321  outputs/k5n3/k5c2_cnf_sha256.txt  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k5c2_cnf_sha256.txt
+65b8a10ebf06011d0b451e8449a7efc5e509472aa48e96266afd5eff7ca2e5d4  outputs/k5n3/P5_case_cnf_sha256.txt  WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/case_cnf_sha256.txt
+c1aeb6bb166207ffa9dfb4b0936c95ff1827e99f6296fc5a5936236edf20c071  outputs/k6n3_3k/k6n3_3k_cadical195_stream.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/k6n3_tops3k_cad195_stream.log
+3c666c6639664e213c44668753cc4292a4621244b615139e87ef77af165de534  outputs/k6n3_3k/P5_k6_tops3k_cnf_sha256.txt  WORKSPACE/runs/2026-12-02-1149/attempts/k-n3/out/k6_tops3k_cnf_sha256.txt
+becebe298e6c7e1d70af76e9e7694bb56c61563e6e54abf5db3b4196939be95a  outputs/k6n3_c2/P5_c2_k6n3_multi8_cnf_sha256.txt  WORKSPACE/runs/2026-12-02-1149/attempts/k-n3-2/out/c2_k6n3_multi8_cnf_sha256.txt
+b9b2c3e7ac39419f24e45e1708c0eda286ccff8c7660b9fd4682b3e80484b975  outputs/lifts/indep_lifts_k5_k6_k7.txt  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/indep_lifts_k5_k6_k7.txt
+11225ea3c0b0b9a016fe116457296dcdc960764aa5a331aa2a9c0cff327527d4  outputs/crosscheck_enc2/enc2_k5_c2.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k5_c2.log
+fa9cd8de33fa0311d58dd0064b16c10d081941e8b18377b566ce1cea41b0bc2d  outputs/crosscheck_enc2/enc2_k5n3_c2_stream.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k5n3_c2_stream.log
+e90dfda03d4e46f9fc5b4c22aa7e95c7df5969ba38bc054133d7bf94465bd078  outputs/crosscheck_enc2/enc2_k6_c2.log  WORKSPACE/runs/2026-12-02-1638/attempts/kn3-cert/code/out/enc2_k6_c2.log

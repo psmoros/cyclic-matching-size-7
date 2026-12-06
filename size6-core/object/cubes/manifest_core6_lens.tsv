@@ -1,0 +1,8 @@
+# SKEL	CUBE	MLIST	CNF_SHA256	PROOF_GZ
+skel/CORE6_H.skel	skel/CORE6_H.jsonl:CORE6_H_S0	out/CORE6_H/CORE6_H_S0.mlist	7c07c54da0946d06e34d408b02804451c1a7a3f41053ff696a4f1b0edcbf4124	out/cert_core6/CORE6_H_S0/CORE6_H_S0.drat.gz
+skel/CORE6_H.skel	skel/CORE6_H.jsonl:CORE6_H_S1	out/CORE6_H/CORE6_H_S1.mlist	42c8fc8d5ba5d3a956bf0b9c072676a3f354d7a10a28ec60e80a262f85811843	out/cert_core6/CORE6_H_S1/CORE6_H_S1.drat.gz
+skel/CORE6_K3_00.skel	skel/CORE6_K3_00.jsonl:CORE6_K3_00_S0	out/CORE6_K3_00/CORE6_K3_00_S0.mlist	d0127f59cfc507ddc981f432a688875ce03d682df0a1a0d0b80eacb1228401ce	out/cert_core6/CORE6_K3_00_S0/CORE6_K3_00_S0.drat.gz
+skel/CORE6_K3_00.skel	skel/CORE6_K3_00.jsonl:CORE6_K3_00_S1	out/CORE6_K3_00/CORE6_K3_00_S1.mlist	577623a55bde4ddc54fc289308d1c4bf99e08ffb8a7ac3f865b8136a674b6a1f	out/cert_core6/CORE6_K3_00_S1/CORE6_K3_00_S1.drat.gz
+skel/CORE6_K3_02.skel	skel/CORE6_K3_02.jsonl:CORE6_K3_02_S0	out/CORE6_K3_02/CORE6_K3_02_S0.mlist	a541ab569b198150b2dc6b74f44f648667a6975c721bf3b5d98d248e5212f98b	out/cert_core6/CORE6_K3_02_S0/CORE6_K3_02_S0.drat.gz
+skel/CORE6_K3_02.skel	skel/CORE6_K3_02.jsonl:CORE6_K3_02_S1	out/CORE6_K3_02/CORE6_K3_02_S1.mlist	facd2454f46541e6a73ff208776ffd24adbc4d1390876185f845d748ac1007f2	out/cert_core6/CORE6_K3_02_S1/CORE6_K3_02_S1.drat.gz
+skel/kernel_only_n6.skel	skel/k6_all.jsonl:K6_all	out/k6_H/K6_all.mlist	14906bb476c42927be6e75fdeeb1b050bbaf99b40684316e739ebcaadfbcf82d	out/k6_cert/K6_all.drat.gz

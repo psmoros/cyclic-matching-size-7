@@ -1,0 +1,9 @@
+instance result/K3_00.cyc3 n=3 complete=False bottom_ties=False sha256=314f3e8a37c19627efd18878921069a77edae094fb13317aff3b7cf2951b4b41
+RESULT: NO_STABLE_MATCHING (solver UNSAT)
+solver: glucose4
+vars: 16
+clauses: 49
+seconds: 0.001
+cnf_sha256: 92aef32100e411f7c93cff0846d63a6f4f2891be4f4859f15bcbea22aa1ff2df
+proof_sha256: 87e7fc2639d06145e1ab57ca9fe0140ab4803f4cf7acca5bcfc8ab5d632e4c75
+drat_trim: s VERIFIED

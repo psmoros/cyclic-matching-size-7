@@ -1,0 +1,2 @@
+randtest instances 27776 (random 20000 + rep images and their one-entry mutants 7776) brute_solvable 24926 brute_unsolvable 2850 mismatches 0
+        3.36 real         3.28 user         0.04 sys

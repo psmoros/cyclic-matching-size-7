@@ -1,0 +1,4 @@
+# SKEL	CUBE	MLIST	CNF_SHA256	PROOF_GZ   (paths relative to claim/; for code/replay.py run as code/replay.py from claim/; only the 3 cubes whose proofs are in claim/)
+cubes/CORE6_H.skel	cubes/CORE6_H.jsonl:CORE6_H_S1	cubes/CORE6_H_S1/CORE6_H_S1.mlist	42c8fc8d5ba5d3a956bf0b9c072676a3f354d7a10a28ec60e80a262f85811843	cubes/CORE6_H_S1/CORE6_H_S1.drat.gz
+cubes/CORE6_K3_00.skel	cubes/CORE6_K3_00.jsonl:CORE6_K3_00_S1	cubes/CORE6_K3_00_S1/CORE6_K3_00_S1.mlist	577623a55bde4ddc54fc289308d1c4bf99e08ffb8a7ac3f865b8136a674b6a1f	cubes/CORE6_K3_00_S1/CORE6_K3_00_S1.drat.gz
+cubes/CORE6_K3_02.skel	cubes/CORE6_K3_02.jsonl:CORE6_K3_02_S1	cubes/CORE6_K3_02_S1/CORE6_K3_02_S1.mlist	facd2454f46541e6a73ff208776ffd24adbc4d1390876185f845d748ac1007f2	cubes/CORE6_K3_02_S1/CORE6_K3_02_S1.drat.gz

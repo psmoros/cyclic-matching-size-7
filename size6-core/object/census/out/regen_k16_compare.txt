@@ -1,0 +1,6 @@
+cnf_sha256 True b2ec5fdfd192d661d6f6bff5f486cf7cd86e4c57e8d1a5d2d39abe34afebb53a
+proof_sha256 True 74b250f1272cfdce96391064b51972d9ec328bb2c17ac4117c1419a061aaad05
+proof_bytes True 66523711
+drat_trim True s VERIFIED
+labelled_blocked True 1944
+classes True 3

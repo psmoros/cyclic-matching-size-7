@@ -1,0 +1,22 @@
+drat-trim pid 34265
+vars 154698 clauses 929263 solver glucose4: UNSAT (14.2 s)
+drat-trim verdict (proof streamed, 32.6 s total): ['s VERIFIED']
+STREAM_VERDICT VERIFIED
+       33.04 real        28.52 user         0.60 sys
+           267190272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               43238  page reclaims
+                  44  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+              298980  messages sent
+               41979  messages received
+                   0  signals received
+               23253  voluntary context switches
+               40590  involuntary context switches
+         76296408251  instructions retired
+         25632502474  cycles elapsed
+           194069320  peak memory footprint
